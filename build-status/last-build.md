@@ -2,8 +2,8 @@
 
 - Result: success
 - Commit: 
-- Run: https://github.com/bidhanonimesh-pixel/Bondhu/actions/runs/52008243245
+- Run: https://github.com/bidhanonimesh-pixel/Bondhu/actions/runs/52012143534
 - APK size: 20M
-- APK MD5: b3210bbc9bb658b6caa37403bb39c838
-- Artifact: [bondhu-debug-apk](https://github.com/bidhanonimesh-pixel/Bondhu/actions/runs/52008243245/artifacts/17935511344) (19607130 bytes)
+- APK MD5: 1abefd10fd915d5b92a7c1d1cbd3159c
+- Artifact: [bondhu-debug-apk](https://github.com/bidhanonimesh-pixel/Bondhu/actions/runs/52012143534/artifacts/17936518796) (19607123 bytes)
 - SDK info: [build-status/sdk.txt](build-status/sdk.txt)
