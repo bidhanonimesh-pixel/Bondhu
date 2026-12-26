@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bondhu</string>
+    <string name="app_tagline">Your personal AI agent on this phone</string>
+
+    <string name="nav_chat">Chat</string>
+    <string name="nav_voice">Voice</string>
+    <string name="nav_agent_run">Agent run</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_personas">Personas &amp; voice</string>
+    <string name="nav_providers">Providers &amp; keys</string>
+    <string name="nav_safety">Safety</string>
+    <string name="nav_self_update">Self-update</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="nav_open_menu">Open menu</string>
+    <string name="menu_label">All screens</string>
+    <string name="menu_wizard">Permission wizard</string>
+    <string name="menu_close">Close menu</string>
+
+    <string name="desc_chat">Talk to Bondhu with text or voice. Bondhu reads the language you write in and answers in the same language.</string>
+    <string name="desc_voice">Speak to Bondhu. Pick the voice, pitch, speed and pronunciation of the answer.</string>
+    <string name="desc_agent_run">Follow the plan, the steps and the tools while Bondhu works on a task.</string>
+    <string name="desc_files">Files and folders that Bondhu makes. Preview documents, images and pages inside the app.</string>
+    <string name="desc_skills">Skill packs and small web apps that add new abilities to Bondhu.</string>
+    <string name="desc_personas">Persona modes from friend to professional. Each persona has its own tone and speaking style.</string>
+    <string name="desc_providers">Add your own AI provider keys: Gemini, OpenRouter, Anthropic and OpenAI-compatible endpoints. The keys stay on this phone.</string>
+    <string name="desc_safety">Choose which actions need your confirmation before Bondhu runs them.</string>
+    <string name="desc_self_update">Ask Bondhu to change its own screens, colours, prompts or skills. You see the plan first and confirm it.</string>
+    <string name="desc_settings">App language, permissions and app information.</string>
+
+    <string name="placeholder_chip">Not built yet</string>
+    <string name="placeholder_milestone">Planned for milestone %1$d</string>
+    <string name="placeholder_note">This screen is a real placeholder. It shows no fake buttons. The features of this screen arrive in a later milestone.</string>
+
+    <string name="settings_language_title">App language</string>
+    <string name="settings_language_note">The switch applies at once. Bondhu still answers in the language you write in.</string>
+    <string name="language_system">Phone default</string>
+    <string name="language_english">English</string>
+    <string name="language_bangla">বাংলা</string>
+
+    <string name="settings_permissions_title">Permissions</string>
+    <string name="settings_permissions_note">Grant or check each permission here.</string>
+    <string name="settings_open_wizard">Open permission wizard</string>
+    <string name="settings_manual_note">Some system screens have no direct link. Open them by hand in Android Settings.</string>
+    <string name="settings_open_settings">Open</string>
+    <string name="settings_no_screen">Android has no settings screen for this. It is asked at use.</string>
+
+    <string name="settings_about_title">About</string>
+    <string name="settings_about_version">Version %1$s</string>
+    <string name="settings_about_package">Package %1$s</string>
+    <string name="settings_about_stage">Milestone 1: app shell and permission wizard</string>
+
+    <string name="status_granted">Granted</string>
+    <string name="status_not_granted">Not granted</string>
+    <string name="status_ask_at_use">Asked at use</string>
+
+    <string name="wizard_header">Set up permissions</string>
+    <string name="wizard_header_note">Each page explains one permission. Grant what you need now. You can come back any time.</string>
+    <string name="wizard_step">Step %1$d of %2$d</string>
+    <string name="wizard_why_title">Why Bondhu needs it</string>
+    <string name="wizard_breaks_title">Without it</string>
+    <string name="wizard_open_settings">Open settings</string>
+    <string name="wizard_allow">Allow now</string>
+    <string name="wizard_next">Next</string>
+    <string name="wizard_back">Back</string>
+    <string name="wizard_finish">Finish</string>
+    <string name="wizard_skip">Skip</string>
+    <string name="wizard_ask_dialog_title">Screen capture consent</string>
+    <string name="wizard_ask_dialog_text">Android shows the screen capture prompt only when a capture starts. There is no settings screen for it. Bondhu asks for your consent every time a capture session starts.</string>
+    <string name="wizard_ask_dialog_ok">I understand</string>
+    <string name="wizard_all_files_legacy">This Android version uses the older storage model. No extra grant is needed.</string>
+
+    <string name="perm_accessibility_title">Accessibility</string>
+    <string name="perm_accessibility_why">Bondhu reads the screen and taps, types, scrolls and goes back for you.</string>
+    <string name="perm_accessibility_breaks">Bondhu cannot use other apps. It can only talk with you.</string>
+
+    <string name="perm_overlay_title">Show over other apps</string>
+    <string name="perm_overlay_why">Bondhu shows the floating bubble and the agent cursor on top of other apps.</string>
+    <string name="perm_overlay_breaks">No bubble and no cursor. You must open Bondhu for every action.</string>
+
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_why">Bondhu sends progress notices and quiet check-in messages.</string>
+    <string name="perm_notifications_breaks">Bondhu works silently. You do not see that a task finished.</string>
+
+    <string name="perm_microphone_title">Microphone</string>
+    <string name="perm_microphone_why">Bondhu listens to your voice commands and answers you with speech.</string>
+    <string name="perm_microphone_breaks">No voice input. You must type every request.</string>
+
+    <string name="perm_all_files_title">All files access</string>
+    <string name="perm_all_files_why">Bondhu creates, reads and deletes files in the folders you allow.</string>
+    <string name="perm_all_files_breaks">Bondhu can only use its own private folder. Shared folders stay closed to it.</string>
+
+    <string name="perm_install_apps_title">Install unknown apps</string>
+    <string name="perm_install_apps_why">Bondhu installs the new version of its own app after you confirm the change.</string>
+    <string name="perm_install_apps_breaks">You must open the file manager and install updates yourself.</string>
+
+    <string name="perm_screen_capture_title">Screen capture</string>
+    <string name="perm_screen_capture_why">Bondhu takes a screenshot to see the screen when the screen tree is not enough.</string>
+    <string name="perm_screen_capture_breaks">Bondhu cannot look at text that the screen tree does not expose.</string>
+
+    <!-- Chat -->
+    <string name="chat_new_chat">New chat</string>
+    <string name="chat_empty_title">Start talking</string>
+    <string name="chat_empty_body">Bondhu answers in the language you write in. Type below, or hold the mic.</string>
+    <string name="chat_input_hint">Write to Bondhu</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_stop">Stop</string>
+    <string name="chat_copy">Copy</string>
+    <string name="chat_retry">Retry</string>
+    <string name="chat_dismiss">Close</string>
+    <string name="chat_delete_chat">Delete chat</string>
+    <string name="chat_error_title">The request failed</string>
+    <string name="chat_persona_label">Persona: %1$s</string>
+    <string name="chat_mic_hold">Hold to talk</string>
+    <string name="chat_listening">Listening…</string>
+    <string name="chat_speak">Speak</string>
+
+    <!-- Voice -->
+    <string name="voice_shared_note">Voice and Chat share one conversation. What you say here appears in Chat.</string>
+    <string name="voice_stt_title">Speech input</string>
+    <string name="voice_stt_available">Speech recognition is available on this device.</string>
+    <string name="voice_stt_unavailable">This device has no speech recognition service. Voice input cannot work here.</string>
+    <string name="voice_stt_lang_note">Speech input uses this language: %1$s. If the service does not support it, Android returns an error.</string>
+    <string name="voice_tts_title">Voice output</string>
+    <string name="voice_tts_engine">Engine: %1$s</string>
+    <string name="voice_tts_voices">%1$d voices on this device.</string>
+    <string name="voice_tts_starting">The speech engine is starting.</string>
+    <string name="voice_tts_failed">Speech engine problem: %1$s</string>
+    <string name="voice_bangla_available">This device has a Bangla voice.</string>
+    <string name="voice_bangla_missing">This device has no Bangla voice. Bangla replies will use the current voice, or stay silent.</string>
+    <string name="voice_voice_choice">Voice</string>
+    <string name="voice_default_voice">Device default</string>
+    <string name="voice_pitch">Pitch</string>
+    <string name="voice_rate">Speed</string>
+    <string name="voice_auto_speak">Read replies aloud</string>
+    <string name="voice_test_speak">Speak a sample</string>
+    <string name="voice_test_speak_bangla">Speak a Bangla sample</string>
+    <string name="voice_stop">Stop voice</string>
+    <string name="voice_last_reply">Last reply</string>
+    <string name="voice_no_reply">No reply yet. Send a message in Chat.</string>
+    <string name="voice_mic_hold">Hold to talk</string>
+    <string name="voice_partial_hint">Your words appear in the box below.</string>
+    <string name="voice_send">Send to conversation</string>
+
+    <!-- Providers -->
+    <string name="providers_current">Active provider</string>
+    <string name="providers_default_note">Default: Google Gemini with gemini-2.5-flash.</string>
+    <string name="providers_key_title">API key</string>
+    <string name="providers_key_saved">Key saved</string>
+    <string name="providers_key_empty">No key</string>
+    <string name="providers_key_hint">Paste the key</string>
+    <string name="providers_key_save">Save key</string>
+    <string name="providers_key_clear">Remove key</string>
+    <string name="providers_key_saved_now">The key is saved for this provider.</string>
+    <string name="providers_key_note">The key is encrypted with the Android Keystore and stays on this phone. Bondhu never logs it and it is never put in the APK.</string>
+    <string name="providers_key_error">The encrypted store failed: %1$s</string>
+    <string name="providers_model">Model</string>
+    <string name="providers_base_url">Base URL</string>
+    <string name="providers_base_url_hint">https://api.example.com/v1</string>
+    <string name="providers_save_model">Save model</string>
+    <string name="providers_test">Test connection</string>
+    <string name="providers_testing">Testing…</string>
+    <string name="providers_test_ok">Connection works. The model replied: %1$s</string>
+    <string name="providers_test_fail">Connection failed: %1$s</string>
+    <string name="providers_use">Use this provider</string>
+
+    <!-- Personas -->
+    <string name="personas_pick">Pick a persona</string>
+    <string name="personas_prompt">Persona prompt</string>
+    <string name="personas_prompt_note">This text is sent to the model as the system prompt. Edit it and save. The change applies to the next reply.</string>
+    <string name="personas_save">Save prompt</string>
+    <string name="personas_reset">Reset to built-in</string>
+    <string name="personas_saved">Prompt saved.</string>
+    <string name="personas_active">Active now</string>
+    <string name="personas_use">Use this persona</string>
+    <string name="personas_edited">Edited</string>
+    <string name="personas_builtin">Built-in</string>
+    <string name="personas_language_rule">Bondhu answers in the language you write in. That rule is inside the prompt.</string>
+
+    <string name="persona_friend">Friend</string>
+    <string name="persona_friend_tag">Warm, funny, remembers your day</string>
+    <string name="persona_normal">Normal</string>
+    <string name="persona_normal_tag">Calm, clear and plain</string>
+    <string name="persona_professional">Professional</string>
+    <string name="persona_professional_tag">Respectful, precise, to the point</string>
+    <string name="persona_girlfriend">Girlfriend</string>
+    <string name="persona_girlfriend_tag">Soft, playful, a little sulky</string>
+    <string name="persona_wife">Wife</string>
+    <string name="persona_wife_tag">Loving, caring, shares daily life</string>
+    <string name="persona_close_friend">Close friend</string>
+    <string name="persona_close_friend_tag">Honest, relaxed, says what it thinks</string>
+    <string name="persona_lover">Lover</string>
+    <string name="persona_lover_tag">Gentle, romantic, attentive</string>
+    <string name="persona_anime">Anime</string>
+    <string name="persona_anime_tag">Bright, lively, dramatic in a fun way</string>
+    <string name="persona_rival">Enemy / rival</string>
+    <string name="persona_rival_tag">Sharp, teasing, loves a good argument</string>
+
+    <!-- Agent and tools -->
+    <string name="nav_accessibility">Accessibility setup</string>
+    <string name="desc_accessibility">Check that the screen reading service is on and working, and run a real screen test.</string>
+    <string name="chat_no_key">No %1$s API key saved. Add one in Providers &amp; keys.</string>
+    <string name="chat_provider_line">%1$s · %2$s</string>
+    <string name="chat_add_image">Add image</string>
+    <string name="chat_image_attached">Image attached for the next message</string>
+    <string name="chat_image_remove">Remove image</string>
+
+    <string name="agent_narration">What Bondhu is doing</string>
+    <string name="agent_narration_prefix">Working</string>
+    <string name="agent_running">Bondhu is working on it.</string>
+    <string name="agent_done">The run finished.</string>
+    <string name="agent_failed">The run stopped with an error.</string>
+    <string name="agent_idle">No run yet. Ask Bondhu for something in Chat.</string>
+    <string name="agent_no_steps">No tool steps yet.</string>
+    <string name="agent_stop">Stop the run</string>
+    <string name="agent_provider_line">Model: %1$s · %2$s</string>
+    <string name="agent_bubble_title">Floating bubble</string>
+    <string name="agent_bubble_note">The bubble stays on top of other apps. Tap it for a small chat. The cursor shows what Bondhu will touch next.</string>
+    <string name="agent_bubble_show">Show bubble</string>
+    <string name="agent_bubble_hide">Hide bubble</string>
+    <string name="agent_bubble_no_permission">Bondhu needs the "show over other apps" permission first.</string>
+
+    <string name="step_waiting">Waiting for you</string>
+    <string name="step_running">Running</string>
+    <string name="step_ok">Done</string>
+    <string name="step_failed">Failed</string>
+    <string name="step_denied">You said no</string>
+
+    <string name="confirm_title">Bondhu wants to act</string>
+    <string name="confirm_remember">Remember my choice for this tool</string>
+    <string name="confirm_allow">Allow</string>
+    <string name="confirm_deny">Do not allow</string>
+    <string name="confirm_tier_sensitive">This action changes something on your phone.</string>
+    <string name="confirm_tier_destructive">This action can remove or replace something.</string>
+    <string name="confirm_action_read_screen">Bondhu will read the current screen.</string>
+    <string name="confirm_action_tap">Bondhu will tap on the screen.</string>
+    <string name="confirm_action_long_press">Bondhu will press and hold on the screen.</string>
+    <string name="confirm_action_type_text">Bondhu will type this text into a field.</string>
+    <string name="confirm_action_clear_text">Bondhu will clear the text in a field.</string>
+    <string name="confirm_action_scroll">Bondhu will scroll the screen.</string>
+    <string name="confirm_action_swipe">Bondhu will swipe on the screen.</string>
+    <string name="confirm_action_back">Bondhu will press back.</string>
+    <string name="confirm_action_home">Bondhu will go to the home screen.</string>
+    <string name="confirm_action_recents">Bondhu will open the recent apps screen.</string>
+    <string name="confirm_action_open_app">Bondhu will open an app.</string>
+    <string name="confirm_action_wait">Bondhu will wait a moment.</string>
+    <string name="confirm_action_unknown">Bondhu will run a tool.</string>
+
+    <string name="bubble_empty">Tap below and tell Bondhu what you need.</string>
+    <string name="bubble_stop">Stop</string>
+    <string name="bubble_voice">Voice</string>
+    <string name="bubble_content_description">Bondhu bubble</string>
+    <string name="bubble_notification_title">Bondhu bubble is on</string>
+    <string name="bubble_notification_text">Tap the bubble to talk with Bondhu.</string>
+
+    <string name="accessibility_service_label">Bondhu screen control</string>
+    <string name="accessibility_service_description">Lets Bondhu read the screen and tap, type, scroll and go back for you. Bondhu asks before sensitive actions.</string>
+    <string name="accessibility_status_title">Screen reading service</string>
+    <string name="accessibility_bound">Service is running</string>
+    <string name="accessibility_not_bound">Service is not running</string>
+    <string name="accessibility_note">Android keeps this switch in its own settings. Turn on "Bondhu screen control" there. Bondhu cannot do it for you.</string>
+    <string name="accessibility_open_settings">Open Android accessibility settings</string>
+    <string name="accessibility_self_test">Run a real screen test</string>
+    <string name="accessibility_self_test_note">The test reads the screen that is open now and shows the raw result. Nothing is tapped.</string>
+    <string name="accessibility_self_test_running">Reading the screen…</string>
+    <string name="accessibility_test_result">Test result</string>
+
+    <string name="safety_master_title">Tools</string>
+    <string name="safety_master_note">When tools are off, Bondhu only talks. It cannot read or touch the screen.</string>
+    <string name="safety_tools_enabled">Allow tools</string>
+    <string name="safety_tools_title">Confirmation rules</string>
+    <string name="safety_tools_note">Safe tools run at once. Sensitive and destructive tools stop and ask you, unless you trust them below.</string>
+    <string name="safety_trusted_count">%1$d tools are trusted</string>
+    <string name="safety_trusted">Trusted</string>
+    <string name="safety_asks">Asks you</string>
+    <string name="safety_safe_note">Safe tools do not need confirmation. They only read the screen or wait.</string>
+    <string name="tier_safe">Safe</string>
+    <string name="tier_sensitive">Sensitive</string>
+    <string name="tier_destructive">Destructive</string>
+
+    <!-- Files -->
+    <string name="files_root_bondhu">Bondhu folder</string>
+    <string name="files_add_folder">Add a folder</string>
+    <string name="files_count">%1$d items</string>
+    <string name="files_search_hint">Search file names</string>
+    <string name="files_sort">Change sort</string>
+    <string name="files_sort_date">Sort: newest first</string>
+    <string name="files_sort_size">Sort: largest first</string>
+    <string name="files_sort_name">Sort: name</string>
+    <string name="files_new_folder">New folder</string>
+    <string name="files_refresh">Refresh</string>
+    <string name="files_gallery">Images</string>
+    <string name="files_entries">Files</string>
+    <string name="files_empty">This folder is empty.</string>
+    <string name="files_folder">Folder</string>
+    <string name="files_share">Share</string>
+    <string name="files_rename">Rename</string>
+    <string name="files_delete">Delete</string>
+    <string name="files_delete_title">Delete this file?</string>
+    <string name="files_delete_body">%1$s will be deleted. This cannot be undone.</string>
+    <string name="files_delete_confirm">Delete</string>
+    <string name="files_name">Name</string>
+    <string name="files_all_files_note">Bondhu writes files in its own folder. With All-files access it can also read and write shared storage. A folder you pick is opened through the Android file picker.</string>
+
+    <string name="preview_failed">The file could not be opened.</string>
+    <string name="preview_unsupported">No preview for this type (%1$s). Use Share to open it in another app.</string>
+
+    <string name="chat_file_open">Tap to open</string>
+    <string name="chat_steps_summary">%1$d tool steps in this chat</string>
+
+    <!-- Milestone 5 -->
+    <string name="nav_calls">Calls</string>
+    <string name="desc_calls">Screen calls, keep a block list, review rejected calls and set an optional SMS reply.</string>
+
+    <string name="channel_reminders">Reminders</string>
+    <string name="channel_reminders_note">Alarms that you asked Bondhu to set.</string>
+    <string name="channel_proactive">Check-ins</string>
+    <string name="channel_proactive_note">Short messages that Bondhu sends when you are quiet.</string>
+    <string name="channel_proactive_title">Bondhu checked in</string>
+    <string name="channel_agent">Bondhu background work</string>
+    <string name="proactive_conversation_title">Check-ins</string>
+
+    <string name="reminders_title">Reminders</string>
+    <string name="reminders_note">Bondhu sets a real alarm on this phone. Tap the notification to open the reminder in Chat.</string>
+    <string name="reminders_empty">No reminders yet. Ask Bondhu in Chat to remind you.</string>
+    <string name="reminders_delete">Delete reminder</string>
+
+    <string name="proactive_title">Check-ins</string>
+    <string name="proactive_note">When you are quiet, Bondhu may write one short message on its own. It is off until you turn it on.</string>
+    <string name="proactive_enable">Allow check-ins</string>
+    <string name="proactive_interval">How often</string>
+    <string name="quiet_hours_value">Quiet hours: %1$d:00 to %2$d:00</string>
+    <string name="quiet_start">Change quiet start</string>
+    <string name="quiet_end">Change quiet end</string>
+    <string name="proactive_limits">Limits: at most one message per interval, four per day, nothing during quiet hours, nothing while you are chatting, and nothing without an API key.</string>
+
+    <string name="calls_title">Calls</string>
+    <string name="calls_summary_note">Bondhu can reject or silence calls that you block. It cannot answer calls.</string>
+    <string name="calls_open">Open call screening</string>
+    <string name="calls_mode">Screening mode</string>
+    <string name="calls_mode_off">Off</string>
+    <string name="calls_mode_blocklist">Block list only</string>
+    <string name="calls_mode_unknown">Block unknown numbers</string>
+    <string name="calls_no_answer_note">Bondhu does not answer calls. Answering needs the default phone app, and Bondhu does not ask for that role. It can only reject or silence a call.</string>
+    <string name="calls_not_supported">Call screening needs Android 10 or newer.</string>
+    <string name="calls_role_on">Android has given Bondhu the call screening role.</string>
+    <string name="calls_role_off">Bondhu does not have the call screening role yet.</string>
+    <string name="calls_give_role">Give the screening role</string>
+    <string name="calls_blocklist">Block list</string>
+    <string name="calls_blocklist_note">Bondhu compares the last 10 digits, so spaces and country codes do not matter.</string>
+    <string name="calls_number">Number</string>
+    <string name="calls_add">Add</string>
+    <string name="calls_auto_reply">SMS after a rejection</string>
+    <string name="calls_auto_reply_enable">Send an SMS reply</string>
+    <string name="calls_auto_reply_text">Reply text</string>
+    <string name="calls_auto_reply_note">This really sends an SMS from your SIM after Bondhu rejects a call. Your mobile operator may charge you. You confirm this once here; after that each rejection sends it.</string>
+    <string name="calls_auto_reply_confirm_title">Send SMS automatically?</string>
+    <string name="calls_auto_reply_confirm_body">After each rejected call, Bondhu will send this text to that number: "%1$s"</string>
+    <string name="calls_sms_permission">Android did not give the SMS permission, so Bondhu cannot send the reply.</string>
+    <string name="calls_log">Rejected calls</string>
+    <string name="calls_log_empty">No rejected calls yet.</string>
+    <string name="calls_clear">Clear the list</string>
+
+    <string name="voice_mode_title">Voice mode</string>
+    <string name="voice_mode_note">Bondhu listens, thinks, answers aloud and listens again. Hold the conversation hands free. Replies that need a tool still ask for your confirmation.</string>
+    <string name="voice_mode_off">Voice mode is off.</string>
+    <string name="voice_mode_listening">Listening</string>
+    <string name="voice_mode_thinking">Thinking</string>
+    <string name="voice_mode_speaking">Speaking</string>
+    <string name="voice_mode_start">Start voice mode</string>
+    <string name="voice_mode_stop">Stop voice mode</string>
+    <string name="voice_mode_barge_in">Interrupt and listen</string>
+    <string name="voice_nothing_heard">Bondhu did not hear any words.</string>
+    <string name="voice_wake_note">Always-on wake word is not possible without the default assistant role, which Bondhu does not ask for. Voice mode stops when you leave it, and the bubble has a push-to-talk button.</string>
+    <string name="bubble_voice_mode">Voice mode</string>
+
+    <string name="files_saf_not_kept">Android did not keep this folder for the next start. You can still use it now.</string>
+    <string name="files_saf_lost">Android no longer gives access to "%1$s". Pick the folder again.</string>
+
+    <!-- Milestone 6: runtime self-update -->
+    <string name="nav_themes">Themes &amp; look</string>
+    <string name="desc_themes">Change the colours, corners, gradient, font and light or dark mode. These changes apply at once.</string>
+
+    <string name="themes_preview">Live preview</string>
+    <string name="themes_preview_title">Bondhu</string>
+    <string name="themes_preview_bubble">A message bubble</string>
+    <string name="themes_preview_card">A card looks like this.</string>
+    <string name="themes_live_note">The preview shows the draft. Press Apply to put it on the whole app.</string>
+    <string name="themes_colours">Colours</string>
+    <string name="themes_accent">Accent</string>
+    <string name="themes_secondary">Secondary</string>
+    <string name="themes_background">Background</string>
+    <string name="themes_surface">Cards</string>
+    <string name="themes_shape_font">Shape, font and mode</string>
+    <string name="themes_radius">Corner radius: %1$d dp</string>
+    <string name="themes_gradient">Gradient fills</string>
+    <string name="themes_font">Font</string>
+    <string name="themes_font_round">Round</string>
+    <string name="themes_font_sans">Sans</string>
+    <string name="themes_font_system">System</string>
+    <string name="themes_mode">Mode</string>
+    <string name="themes_mode_light">Light</string>
+    <string name="themes_mode_dark">Dark</string>
+    <string name="themes_mode_system">System</string>
+    <string name="themes_dark_note">In dark mode the app keeps dark panels. Your accent and secondary colours stay.</string>
+    <string name="themes_apply">Apply</string>
+    <string name="themes_reset">Reset</string>
+    <string name="themes_presets">Presets</string>
+    <string name="themes_preset_name">Preset name</string>
+    <string name="themes_save_preset">Save preset</string>
+
+    <string name="skills_title">Skills</string>
+    <string name="skills_note">A skill is a folder with a manifest and one HTML page. Its page can call only the tools the manifest names. A skill page has no file access and no network unless the manifest asks for network.</string>
+    <string name="skills_import">Import .zip</string>
+    <string name="skills_refresh">Refresh</string>
+    <string name="skills_empty">No skills yet. Ask Bondhu in Chat to add one, or import a .zip.</string>
+    <string name="skills_no_description">No description.</string>
+    <string name="skills_tools">Tools: %1$s</string>
+    <string name="skills_permissions">Permissions: %1$s</string>
+    <string name="skills_open">Open</string>
+    <string name="skills_edit">Edit manifest</string>
+    <string name="skills_delete">Delete</string>
+    <string name="skills_edit_title">Edit the manifest</string>
+    <string name="skills_save">Save</string>
+    <string name="skills_delete_title">Delete this skill?</string>
+    <string name="skills_delete_body">The folder of "%1$s" and its files will be removed.</string>
+    <string name="skills_declared">Declared tools: %1$s</string>
+    <string name="skills_close">Close</string>
+    <string name="skills_confirm">%1$s needs your yes</string>
+    <string name="skills_allow">Allow</string>
+    <string name="skills_deny">No</string>
+    <string name="skills_no_ui">This skill has no UI file.</string>
+    <string name="skills_network_note">Every bridge call is logged in the skill folder as calls.log.</string>
+
+    <string name="selfupdate_title">Change Bondhu by words</string>
+    <string name="selfupdate_note">Write what you want. Bondhu applies theme, persona and skill changes at once. A request that needs new app code gets a change request file instead. Bondhu cannot rewrite its own installed code.</string>
+    <string name="selfupdate_hint">For example: make the app teal and rounder</string>
+    <string name="selfupdate_apply">Apply request</string>
+    <string name="selfupdate_reading">Reading the request</string>
+    <string name="selfupdate_confirm">%1$s needs your yes</string>
+    <string name="selfupdate_changed">What changed</string>
+    <string name="selfupdate_no_code">These are saved settings on this phone. No app code was changed and no APK was rebuilt.</string>
+    <string name="selfupdate_needs_apk">This needs a new APK</string>
+    <string name="selfupdate_prepare">Prepare a change request</string>
+    <string name="selfupdate_request_written">Wrote the request file: %1$s</string>
+    <string name="selfupdate_failed">Not applied: %1$s</string>
+    <string name="selfupdate_can">What Bondhu can change</string>
+    <string name="selfupdate_can_body">Colours, corners, gradient, font, light or dark mode, persona prompts, new personas, shared house rules, and skill packs.</string>
+    <string name="selfupdate_cannot_body">Bondhu cannot change its own code, layout, manifest or permissions while it runs. Those need a new build and a fresh install.</string>
+    <string name="selfupdate_safety">Self-update tools never touch API keys and never change the confirmation gate. A tool that sends messages or deletes files still asks you first.</string>
+    <string name="selfupdate_tools">Self-update tools: %1$s</string>
+
+    <string name="personas_new">New persona</string>
+    <string name="personas_new_title">New persona</string>
+    <string name="personas_name">Name</string>
+    <string name="personas_tagline">One short line</string>
+    <string name="personas_create">Add persona</string>
+    <string name="personas_house_rules">Shared house rules</string>
+    <string name="personas_house_rules_note">These rules go after every persona prompt. Edit them to change how Bondhu behaves in all modes.</string>
+    <string name="personas_house_rules_save">Save rules</string>
+    <string name="personas_history">Change history</string>
+    <string name="personas_history_note">The last changes, newest first. Revert puts the old value back.</string>
+    <string name="personas_history_empty">No changes yet.</string>
+    <string name="personas_revert">Revert</string>
+
+    <string name="themes_contrast_title">Hard to read</string>
+    <string name="themes_contrast_accent">The accent colour is weak on the background (ratio %1$.2f, need 3.0).</string>
+    <string name="themes_contrast_secondary">The secondary colour is weak on the background (ratio %1$.2f, need 3.0).</string>
+    <string name="themes_contrast_surface">Cards and the background are almost the same colour.</string>
+    <string name="themes_contrast_fix">Fix contrast</string>
+
+    <string name="skills_history">Skill history</string>
+    <string name="skills_history_note">Skills that Bondhu added. Revert deletes that skill folder.</string>
+
+    <string name="update_tab_words">By words</string>
+    <string name="update_tab_version">New version</string>
+    <string name="update_current">This copy</string>
+    <string name="update_version">Version %1$s, code %2$d</string>
+    <string name="update_built_note">This is the version that is installed on this phone now. It comes from Android, not from a file.</string>
+    <string name="update_how">How a real update works</string>
+    <string name="update_loop_en">1. You write a change in the panel or in a chat. 2. If it needs code, Bondhu writes a change request file. 3. You open that file in a Code chat, and the chat edits the source in this project. 4. The project builds a new APK. 5. You install the new APK on the phone.</string>
+    <string name="update_loop_bn">১. আপনি প্যানেলে বা চ্যাটে বদল লিখুন। ২. কোড লাগলে বন্ধু একটি বদলের অনুরোধ ফাইল লেখে। ৩. সেই ফাইলটি একটি Code চ্যাটে খুলুন, চ্যাট এই প্রজেক্টের সোর্স বদলায়। ৪. প্রজেক্ট নতুন APK তৈরি করে। ৫. আপনি ফোনে নতুন APK ইনস্টল করেন।</string>
+    <string name="update_no_self_build">Bondhu does not rebuild itself and does not install an APK without Android asking you first. A new version always comes from a new build.</string>
+    <string name="update_requests">Change request files</string>
+    <string name="update_requests_note">Real files in the app folder, under change-requests. Open one, share it to a Code chat, or delete it.</string>
+    <string name="update_requests_empty">No change request files yet.</string>
+    <string name="update_open">Open</string>
+    <string name="update_share">Share</string>
+    <string name="update_install">Install an APK file</string>
+    <string name="update_install_note">Pick an APK that you already have. Bondhu copies it and opens the Android package installer.</string>
+    <string name="update_install_button">Pick an APK</string>
+    <string name="update_install_truth">Android always shows its own install dialog with the permissions. Bondhu cannot skip it and cannot install silently.</string>
+    <string name="update_allow_installs">Android needs your permission first. Turn on "Allow from this source" for Bondhu, then press Pick an APK again.</string>
+    <string name="update_installer_open">The Android package installer is open. Confirm there to install.</string>
+    <string name="update_changelog">Changelog</string>
+    <string name="update_changelog_empty">The changelog file could not be read.</string>
+    <string name="update_delete_title">Delete this change request?</string>
+    <string name="update_delete_body">"%1$s" will be removed from the app folder.</string>
+    <string name="update_note_title">Updated to %1$s</string>
+    <string name="update_note_ok">OK</string>
+</resources>
