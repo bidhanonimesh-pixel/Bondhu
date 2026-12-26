@@ -23,7 +23,8 @@ jobs:
         run: |
           if [ ! -d app/src ]; then
             echo "Sources missing. Download the source archive."
-            curl -fsSL -o /tmp/src.tar.gz https://tmpfiles.org/dl/wsASN3DIKroa/bondhu-src.tar.gz
+            curl -fsSL -o /tmp/src.tar.gz https://bondhu-source-transfer-mcw80c-preview.freebuff.site/bondhu-src.tar.gz
+            echo "5084ea676c696f4db921721c3ce0d1d9  /tmp/src.tar.gz" | md5sum -c -
             tar xzf /tmp/src.tar.gz -C . --exclude='./.github/*'
             ls
           else
@@ -99,6 +100,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else
-            git commit -m "Build status for run ${{ github.run_id }} [skip ci]"
+            git commit -m "Add project sources and build status for run ${{ github.run_id }} [skip ci]"
             git push
           fi
