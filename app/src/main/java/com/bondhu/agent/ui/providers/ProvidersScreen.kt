@@ -84,9 +84,13 @@ fun ProvidersScreen(
         mutableStateOf(settings.baseUrlFor(selected))
     }
     var savedFlash by remember { mutableStateOf(false) }
+    var saveError by remember(selected) { mutableStateOf<String?>(null) }
     var testing by remember { mutableStateOf(false) }
     var result by remember { mutableStateOf<TestResult?>(null) }
-    val hasSavedKey = secureStore.hasKey(selected)
+    // The screen reads the key from storage into state, so the pill and the test
+    // button always use the same value the store just returned.
+    var savedKey by remember(selected) { mutableStateOf(secureStore.key(selected)) }
+    val hasSavedKey = savedKey.isNotBlank()
 
     Column(
         modifier = Modifier
@@ -177,9 +181,18 @@ fun ProvidersScreen(
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Button(
                         onClick = {
-                            if (secureStore.setKey(selected, keyInput)) {
+                            val ok = secureStore.setKey(selected, keyInput)
+                            // Read the key back, so the screen only says "saved"
+                            // when the value is really in storage.
+                            val stored = secureStore.key(selected)
+                            if (ok && stored.isNotBlank()) {
+                                savedKey = stored
                                 keyInput = ""
                                 savedFlash = true
+                                saveError = null
+                            } else {
+                                savedFlash = false
+                                saveError = secureStore.initError
                             }
                         },
                         enabled = keyInput.isNotBlank(),
@@ -190,7 +203,9 @@ fun ProvidersScreen(
                     OutlinedButton(
                         onClick = {
                             secureStore.clear(selected)
+                            savedKey = ""
                             savedFlash = false
+                            saveError = null
                         },
                         enabled = hasSavedKey,
                         shape = RoundedCornerShape(50)
@@ -205,11 +220,13 @@ fun ProvidersScreen(
                         color = scheme.secondary
                     )
                 }
-                Text(
-                    text = stringResource(R.string.providers_key_note),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = scheme.onSurfaceVariant
-                )
+                saveError?.let { error ->
+                    Text(
+                        text = stringResource(R.string.providers_key_error, error),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = scheme.error
+                    )
+                }
             }
         }
 
@@ -258,7 +275,7 @@ fun ProvidersScreen(
                     }
                     Button(
                         onClick = {
-                            val keyToUse = keyInput.ifBlank { secureStore.key(selected) }
+                            val keyToUse = keyInput.ifBlank { savedKey }
                             val config = ProviderConfig(
                                 provider = selected,
                                 apiKey = keyToUse,
