@@ -3,8 +3,6 @@ name: Build APK
 on:
   push:
     branches: [ main ]
-    paths-ignore:
-      - 'build-status/**'
   workflow_dispatch:
 
 permissions:
@@ -25,7 +23,8 @@ jobs:
             echo "Sources missing. Download the source archive."
             curl -fsSL -o /tmp/src.tar.gz https://bondhu-source-transfer-mcw80c-preview.freebuff.site/bondhu-src.tar.gz
             echo "5084ea676c696f4db921721c3ce0d1d9  /tmp/src.tar.gz" | md5sum -c -
-            tar xzf /tmp/src.tar.gz -C . --exclude='./.github/*'
+            tar xzf /tmp/src.tar.gz -C .
+            git checkout -- .github
             ls
           else
             echo "Sources already in the repo."
@@ -37,11 +36,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Install platform 35 and build tools
-        run: sdkmanager --install "platforms;android-35" "build-tools;35.0.0" "platform-tools"
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          which sdkmanager
+          sdkmanager --version
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager --install "platforms;android-35" "build-tools;35.0.0" "platform-tools"
 
       - name: Cache Gradle
         uses: actions/cache@v4
@@ -100,6 +101,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "Nothing to commit."
           else
-            git commit -m "Add project sources and build status for run ${{ github.run_id }} [skip ci]"
+            git commit -m "Build run ${{ github.run_id }} (${{ job.status }}) [skip ci]"
             git push
           fi
